@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fixlydesk/dmg2pkg-converter/releases/latest"><strong>⬇ Download the latest version</strong></a>
+  <a href="https://fixlydesk.com/tools/dmg2pkg-converter"><strong>⬇ Download the latest version</strong></a>
 </p>
 
 ---
@@ -38,11 +38,12 @@ drop in a DMG and get a clean, deployable `.pkg`.
   line-of-business apps.
 - **Settings.** Choose where packages are saved, whether to show them in Finder when they're done,
   and which certificate to sign with.
-- **Built-in updates.** Check for Updates finds new releases here and installs them for you.
+- **Built-in updates.** Check for Updates finds new releases and installs them for you.
 
 ## Install
 
-1. Download **`DMG2PKG-Converter-<version>.dmg`** from [Releases](https://github.com/fixlydesk/dmg2pkg-converter/releases/latest).
+1. Download **`DMG2PKG-Converter-<version>.dmg`** from the [FixlyDesk download page](https://fixlydesk.com/tools/dmg2pkg-converter)
+   (also available under [Releases](https://github.com/fixlydesk/dmg2pkg-converter/releases/latest)).
 2. Open it and **double-click DMG2PKG Converter**. It installs itself into Applications, then offers
    **Launch App**.
 
@@ -66,7 +67,7 @@ Login Items payload. Each Mac logs the install to `/Library/Logs/DMG2PKG Convert
 ## Requirements
 
 - macOS 27 or later
-- Apple silicon or Intel Mac
+- Apple silicon Mac
 
 ## Uninstall
 
@@ -78,6 +79,10 @@ Packages you've converted are not affected.
 See [Releases](https://github.com/fixlydesk/dmg2pkg-converter/releases), or open
 **DMG2PKG Converter → What's New…** in the app.
 
+## Support
+
+Questions or problems: **Support@FixlyDesk.com**
+
 ---
 
-<p align="center">© 2026 FixlyDesk</p>
+<p align="center">© 2026 FixlyDesk, LLC. All rights reserved.</p>
