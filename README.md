@@ -46,7 +46,7 @@ drop in a DMG and get a clean, deployable `.pkg`.
 ## Pricing
 
 - **One free conversion on each Mac.** No account needed. Only a successful conversion uses it up.
-- **Then a subscription:** **$4.99 per Mac per month**, or **$49.99 per Mac per year**.
+- **Then a subscription:** **$5.49 per Mac per month, or $52.99 per Mac per year (card processing included).**.
   [Subscribe on fixlydesk.com](https://fixlydesk.com/tools/dmg2pkg-converter).
 - **Sign in with your FixlyDesk account** from **DMG2PKG Converter → Account…**. Sign-in happens in
   your browser; the app never asks for your password.
